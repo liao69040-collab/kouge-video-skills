@@ -1,0 +1,33 @@
+{
+  "reviewer": "",
+  "build": "",
+  "items": {
+    "source": "",
+    "first5": "",
+    "cuts": "",
+    "scope": "",
+    "captions": "",
+    "geometry": "",
+    "cards_and_smoke": "",
+    "voice": "",
+    "music": "",
+    "covers": "",
+    "post": "",
+    "playback": ""
+  },
+  "open_issues": [],
+  "confirmed": {
+    "source": false,
+    "first5": false,
+    "cuts": false,
+    "scope": false,
+    "captions": false,
+    "geometry": false,
+    "cards_and_smoke": false,
+    "voice": false,
+    "music": false,
+    "covers": false,
+    "post": false,
+    "playback": false
+  }
+}

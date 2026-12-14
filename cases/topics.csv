@@ -1,0 +1,5 @@
+id,source,start_s,end_s,mode,audience,question,first_words,speaker,hook_start_s,hook_end_s,payoff_s,remove_original,scope,answer,claim,evidence,privacy,title,tags,decision,hook,proof,search,save
+DEMO-01,虚拟示例A,0,60,live,电气考研择校的学生,两所学校的分数能直接比吗,先看考的科目是不是一样,host,0,3.6,3,na,同一年同一专业也需看考试科目,比较试卷、招生范围和录取口径，再决定备考方向,opinion,虚拟教学案例，无真实政策结论,clear,电气考研，两校分数怎么比？,#电气考研 #院校选择 #专业课,4,4,3,4,4
+DEMO-02,虚拟示例B,320,405,call,想帮孩子选岗的家长,孩子想留在家乡，选岗先看什么,想留在家乡，先看工作地点,host,349.2,353.4,3.6,yes,对工作地点有明确偏好的家庭,问清具体地区，再对照岗位条件，不把单位名称当成工作地点,opinion,虚拟教学案例，无真实来电者,clear,国网选岗，想留在家乡先看哪一栏？,#国家电网 #电气就业 #岗位选择,4,4,3,3,3
+DEMO-03,虚拟示例C,0,49,talk,第一次看招聘表的同学,怎么对照岗位条件,先把你的专业全称写下来,host,0,3.1,2.8,na,按当期岗位表逐项比对,记录专业全称，再核对岗位要求，有疑问问招录单位,opinion,虚拟教学案例，无真实岗位数据,clear,看岗位表前先写下专业全称,#国家电网 #专业选择 #求职准备,3,3,3,3,4
+DEMO-04,虚拟反例D,5,24,call,咨询录取概率的学生,这个分数能被录取吗,老师您好我想问一下那个,caller,5,14,8,na,年份院校未核实,缺少可比口径,pending,缺少实际出处,pending,这个分就稳了？,#电气考研,4,0,0,3,0

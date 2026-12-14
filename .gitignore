@@ -1,0 +1,26 @@
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.local/
+jobs/
+private/
+*.local.json
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.m4a
+*.mkv
+*.ttf
+*.otf
+*.ttc
+*.srt
+*.ass
+*.png
+*.jpg
+*.zip
+!assets/night-study.m4a
+!/assets/bgm/NADA NEAT - ZEKEN.mp3

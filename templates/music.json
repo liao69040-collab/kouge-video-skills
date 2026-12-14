@@ -1,0 +1,22 @@
+{
+  "preferred": {
+    "name": "NADA NEAT - ZEKEN",
+    "jianying_id": "7659338651972913168",
+    "sha256": "d225838f9050dbdba3775ef34433fa016ec0b7088678aece6067ccd9f5163a08",
+    "file": "assets/bgm/NADA NEAT - ZEKEN.mp3"
+  },
+  "included": {
+    "name": "晚自习",
+    "bpm": 84,
+    "bars": 8,
+    "generator": "tools/music.py"
+  },
+  "new_track_fields": [
+    "曲名",
+    "版本",
+    "使用范围与依据",
+    "原曲实测",
+    "成片人声与配乐响度差",
+    "接缝与尾淡试听"
+  ]
+}
