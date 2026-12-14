@@ -2,7 +2,7 @@
 
 在项目根目录执行。先确认任务属于拍摄口播、直播切片、家长连线或已有成片质检。只处理指定输入。所有工具在本机运行。请求发布工程只涉及仓库，发布作品需要另有明确指示。
 
-本版含完整原曲，保持私有。完成校字与布局后，可执行 `python3 tools/studio.py finish JOB --music project` 连续运行混音、渲染与自动检查，停在人工复核。
+本仓库公开可读。原片、审片记录与个人配置只留在本机。完成校字与布局后，可执行 `python3 tools/studio.py finish JOB --music project` 连续运行混音、渲染与自动检查，停在人工复核。
 
 ## 从收到原片到审片
 
@@ -12,7 +12,7 @@
 | 2 | 读 [选题](skills/kouge-editorial/SKILL.md)，给所有问题标时码、后续、受众、前五秒、证据、适用范围、去留 | `topics.csv` 运行 rank。高分无证据仍待查。用 `studio.py pick 整场目录 题号 新目录` 建题，复用同一原片的转写，再按原声填剪点 |
 | 3 | 写 `plan.json`。每段原话的起止点和保留理由明确，重排去重。先过 plan，再剪 | 播放 `cut.mp4`。按 `edl.json` 听首尾和接缝，修改剪点就重新剪 |
 | 4 | 仅对干净精剪重新识别。检查否定、年份、批次、人数、分母、院校和同音词。校正单行字幕，保留两个机器稿 | `gate.py JOB cut`。疑似错词、重复或空白是复听位置。不要全局替换 |
-| 5 | 读 [声音](skills/kouge-sound/SKILL.md)。留同期人声和私有项目内的《NADA NEAT - ZEKEN》，换曲时记录使用范围，测原声、乐轨、合成后及编码后响度。无合成口播 | `audio.json`、`music.json`、`gate.py JOB sound`，检查首个有效音节、弱声和循环点 |
+| 5 | 读 [声音](skills/kouge-sound/SKILL.md)。留同期人声和项目内的《NADA NEAT - ZEKEN》，换曲时记录使用范围，测原声、乐轨、合成后及编码后响度。无合成口播 | `audio.json`、`music.json`、`gate.py JOB sound`，检查首个有效音节、弱声和循环点 |
 | 6 | 读 [画面](skills/kouge-layout/SKILL.md)。量发顶与下巴，写本条 `layout.json`。全画幅适配。说明卡按需放，檀香提示只在已确认且可见时放 | 原声片最上、最下的头部位置。封面对比至少两帧。不要沿用示例文案 |
 | 7 | 执行 render，再检查 export。打开 `review.html`，看前后对照、图解进退、两张封面、文案，听最轻一句 | [复核](skills/kouge-review/SKILL.md) 与 [12 项问题](templates/questions.json)。按实际观察录入时间、问题、修复和结果，留空项标待核 |
 | 8 | 复核完成后导入本人审片记录，运行 deliver 并读回输出。只复制四个实体文件 | 全部版本摘要相符，无额外文件和链接。没有复核时明确交付状态为内部试看 |

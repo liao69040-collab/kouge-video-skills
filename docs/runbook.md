@@ -22,7 +22,7 @@ python3 tools/studio.py bind --whisper "/实际路径/whisper-cli" --model "/实
 ./setup.sh --strict
 ```
 
-`--strict` 检查完整环境。导入 SRT 时可跳过本机语音识别依赖，改用普通检查。`.local/config.json` 不进版本控制。曲目优先级从高到低为本次 `--music`、环境变量 `KOUGE_BGM`、`bind --bgm` 本机绑定、项目原曲。指定的曲目缺失会提示处理，原曲校验失败时从可信的私有包恢复，不能用同名文件顶替。脚本不安装字体或下载模型。
+`--strict` 检查完整环境。导入 SRT 时可跳过本机语音识别依赖，改用普通检查。`.local/config.json` 不进版本控制。曲目优先级从高到低为本次 `--music`、环境变量 `KOUGE_BGM`、`bind --bgm` 本机绑定、项目原曲。指定的曲目缺失会提示处理，原曲校验失败时从可信的项目包恢复，不能用同名文件顶替。脚本不安装字体或下载模型。
 
 ## 2　全片转写与选题
 
